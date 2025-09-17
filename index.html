@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>Survey Form</title>
+  </head>
+  <body>
+
+    <form id="surveyform">
+        <h1>Survey Form</h1>
+      <!--- name field --->
+      <label for="name">name</label>
+      <input id="name" required />
+      <!---email field --->
+      <label for="email">email</label>
+      <input id="email" required />
+      <!--- satisfaction dropdown--->
+      <label for="satisfaction">How Satisfied Are You?</label>
+      <select id="satisfaction" required>
+        <option value="">-- select an option ---</option>
+        <option value="very Satisfied">very satisfied</option>
+        <option value="Satisfied">satisfied</option>
+        <option value="neutral">neutral</option>
+        <option value="dissatisfied">dissatisfied</option>
+        <option value="very dissatisfied">very dissatisfied</option>
+      </select>
+
+      <p>would you recommend us to a friend?</p>
+      <input type="radio" id="yes" name="recommendation" value="yes" required />
+      <label for="recommendation">yes</label>
+      <input type="radio" id="no" name="recommendation" value="No" required />
+      <label for="recommendation">No</label>
+      <br />
+      <label for="comments">Additional comments</label>
+      <textarea id ="comments" placeholder="your comments"></textarea>
+      <button type ="submit" id ="submitButton">submit</button>
+      <div id ="formFeedback"></div>
+    </form>
+    <script src="./script.js"></script>
+  </body>
+</html>
