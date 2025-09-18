@@ -1,43 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="./styles.css" />
-    <title>Survey Form</title>
-  </head>
-  <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./styles.css" />
+  <title>Survey Form</title>
+</head>
+<body>
 
-    <form id="surveyform">
-        <h1>Survey Form</h1>
-      <!--- name field --->
-      <label for="name">name</label>
-      <input id="name" required />
-      <!---email field --->
-      <label for="email">email</label>
-      <input id="email" required />
-      <!--- satisfaction dropdown--->
-      <label for="satisfaction">How Satisfied Are You?</label>
-      <select id="satisfaction" required>
-        <option value="">-- select an option ---</option>
-        <option value="very Satisfied">very satisfied</option>
-        <option value="Satisfied">satisfied</option>
-        <option value="neutral">neutral</option>
-        <option value="dissatisfied">dissatisfied</option>
-        <option value="very dissatisfied">very dissatisfied</option>
-      </select>
+  <form id="surveyForm">
+    <h1>Survey Form</h1>
 
-      <p>would you recommend us to a friend?</p>
-      <input type="radio" id="yes" name="recommendation" value="yes" required />
-      <label for="recommendation">yes</label>
-      <input type="radio" id="no" name="recommendation" value="No" required />
-      <label for="recommendation">No</label>
-      <br />
-      <label for="comments">Additional comments</label>
-      <textarea id ="comments" placeholder="your comments"></textarea>
-      <button type ="submit" id ="submitButton">submit</button>
-      <div id ="formFeedback"></div>
-    </form>
-    <script src="./script.js"></script>
-  </body>
+    <!-- Name field -->
+    <label for="name">Name *</label>
+    <input type="text" id="name" required />
+
+    <!-- Email field -->
+    <label for="email">Email *</label>
+    <input type="email" id="email" required />
+
+    <!-- Satisfaction dropdown -->
+    <label for="satisfaction">How satisfied are you?</label>
+    <select id="satisfaction" required>
+      <option value="">-- Select an option --</option>
+      <option value="Very Satisfied">Very Satisfied</option>
+      <option value="Satisfied">Satisfied</option>
+      <option value="Neutral">Neutral</option>
+      <option value="Dissatisfied">Dissatisfied</option>
+      <option value="Very Dissatisfied">Very Dissatisfied</option>
+    </select>
+
+    <!-- Recommendation radio buttons -->
+    <p>Would you recommend us to a friend?</p>
+    <label><input type="radio" name="recommendation" value="Yes" required /> Yes</label>
+    <label><input type="radio" name="recommendation" value="No" required /> No</label>
+
+    <!-- Comments -->
+    <label for="comments">Additional Comments</label>
+    <textarea id="comments" placeholder="Your comments"></textarea>
+
+    <!-- Submit button and feedback -->
+    <button type="submit" id="submitButton">Submit</button>
+    <div id="formFeedback"></div>
+  </form>
+
+  <!-- Summary output -->
+  <section id="submissionSummary"></section>
+
+  <script src="./script.js"></script>
+</body>
 </html>
